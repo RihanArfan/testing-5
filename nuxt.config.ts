@@ -6,6 +6,7 @@ export default defineNuxtConfig({
   hub: {
     kv: true,
     cache: true,
+    blob: true,
     bindings: {
       observability: {
         logs: true,
